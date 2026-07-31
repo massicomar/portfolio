@@ -8,8 +8,8 @@ services:
       dockerfile: Dockerfile
     restart: unless-stopped
     networks:
-      - web_network
+      - web-network
 
 networks:
-  web_network:
+  web-network:
     external: true
