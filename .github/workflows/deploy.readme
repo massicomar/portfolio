@@ -1,0 +1,10 @@
+What does deploy.yml do?
+
+deploy.yml is a GitHub Actions CI automation:
+
+1. Whenever code gets pushed to the main branch, it activates
+2. When it activates, it:
+  2.1. Connects to the VPS
+  2.2. Navigates to the repo directory
+  2.3. Pulls all the changes
+  2.4. Rebuilds the container

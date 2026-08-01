@@ -1,0 +1,28 @@
+name: Deploy to Netcup VPS
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          script: |
+
+            # Navigate to the site folder on the VPS
+            cd ${{ secrets.VPS_SITE_FOLDER }}
+            
+            # Pull the latest code from the main branch
+            git pull origin main
+            
+            # Rebuild and restart the container without downtime
+            docker compose up -d --build
