@@ -4,12 +4,102 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio</title>
+    <link rel="stylesheet" href="styles/index.css" />
+    <link rel="stylesheet" href="styles/navbar.css"/>
+    <link rel="stylesheet" href="styles/font.css"/>
   </head>
   <body>
+
+    <!-- Navigation Bar -->
+    <header>
+      <div class="logo navbar-logo">
+        <img src="src/images/M Logo.svg" alt="Logo of an 'M' letter">
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="lang">
+        <h1>L</h1>
+      </div>
+    </header>
+
+    <!-- Body Content -->
     <main>
-      <h1>Portfolio</h1>
-      <p>Your Express server is running.</p>
-      <p> If you see this, the automation worked! </p>
+
+      <!-- Logo Section, static on page -->
+      <div class="logo-wrapper">
+        <div class="logo-bg">
+
+        </div>
+        <div class="logo" id="lg">
+          <img src="src/images/M Logo.svg" alt="Logo of an 'M' letter">
+        </div>
+      </div>
+
+      <!--  These cards will scroll -->
+      <div class="info">
+        <div class="card" id="about">
+        <h1>About me</h1>
+        <p>
+            Hello! I'm Massi, a <strong>web developer</strong> focusing on <strong>accessible design</strong>, and Computer Science student at Universidad Nacional de La Plata.
+        </p>
+        <h2>My Background</h2>
+        <p>
+            As a student, I have worked on several projects, implementing <strong>Agile methodologies</strong> together with diverse groups. This experience has sharpened my communication, adaptability, and collaborative problem-solving skills.
+        </p>
+        <p>
+            As a freelance developer, I partner with clients to bring them <strong> complete systems and applications</strong>, and <strong>modern website renovations</strong>. Here, I've learned to understand the needs of clients and deliver high-quality work on time.
+        </p>
+        <h2>Core Technologies</h2>
+        <p>
+            Throughout my years studying and working, I've learned to utilize all of these technologies, as well as <strong>leveraging AI to accelerate development processes and build efficient, scalable solutions</strong>.
+        </p>
+        <div class="technologies">
+            <img src="src/images/js.svg" alt="JavaScript logo">
+            <img src="src/images/react.svg" alt="React logo">
+            <img src="src/images/angular.svg" alt="Angular logo">
+            <img src="src/images/git.svg" alt="Git logo">
+            <img src="src/images/java.svg" alt="Java logo">
+            <img src="src/images/python.svg" alt="Python logo">
+            <img src="src/images/postgresql.svg" alt="PosrgreSQL logo">
+            <img src="src/images/git.svg" alt="Git logo">
+            <img src="src/images/docker.svg" alt="docker logo">
+        </div>
+        <p>
+            It is my goal to make the web a more accessible place, if you have a project you want to create, or want to work together, let's get in touch!
+     
+        </p>
+    <div class="about-buttons">
+      <a class="about-button primary" href="#contact">Contact me</a>
+      <a class="about-button secondary" href="#projects">See my work</a>
+    </div>
+
+        </div>
+
+        <div class="card" id="projects">
+          <h1>My Projects</h1>
+          <p>Your Express server is running.</p>
+          <p> If you see this, the automation worked! </p>
+        </div>
+      
+        <div class="card" id="contact">
+          <h1>Get in touch</h1>
+          <p>Your Express server is running.</p>
+          <p> If you see this, the automation worked! </p>
+        </div>
+      </div>
+      
+    
     </main>
+
+    <!-- Footer --> 
+    <footer>
+      <p>&copy; 2024 Your Name. All rights reserved.</p>
+    </footer>
+
   </body>
 </html>
